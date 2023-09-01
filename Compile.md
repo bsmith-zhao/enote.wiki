@@ -1,0 +1,3 @@
+When compile, make sure to copy the [lib/libsodium-64.dll] into the output folder, in default the code use 64bits libsodium, you can change the setting in the [util/crypt/sodium/Api.cs] file, the [Api.dll] field, and use the another 32bits [lib/libsodium-32.dll].
+
+I use the Visual Studio 2017 with [.net platform 4.8.1] to compile the source, if you use other Visual Studio / .net version, may be need some changes in the specific platform.
